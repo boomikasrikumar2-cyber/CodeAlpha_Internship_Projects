@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S. Boomika - Personal Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #283048, #859398);
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        header h1 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 18px;
+        }
+
+        nav {
+            background-color: #222;
+            text-align: center;
+            padding: 15px;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #00d4ff;
+        }
+
+        section {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+        }
+
+        section h2 {
+            color: #283048;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #859398;
+            padding-bottom: 8px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skills span {
+            background: #283048;
+            color: white;
+            padding: 10px 18px;
+            border-radius: 20px;
+        }
+
+        .project {
+            background: #f0f2f5;
+            padding: 18px;
+            margin: 15px 0;
+            border-radius: 8px;
+        }
+
+        .project h3 {
+            color: #283048;
+            margin-bottom: 8px;
+        }
+
+        .contact p {
+            margin: 8px 0;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 30px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
+
+            section {
+                margin: 15px;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>S. Boomika</h1>
+        <p>Computer Science Student</p>
+        <p>Frontend Developer | Web Designer</p>
+        <p>Welcome to My Personal Portfolio</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            Hello! My name is S. Boomika.
+            I am a Computer Science student who is interested
+            in frontend development and web designing.
+            I enjoy learning new technologies and creating
+            simple and attractive websites.
+        </p>
+    </section>
+
+    <section id="education">
+        <h2>Education</h2>
+        <h3>Bachelor of Computer Science and Engineering</h3>
+        <p>Currently pursuing 3rd Year</p>
+    </section>
+
+    <section id="skills">
+        <h2>My Skills</h2>
+        <div class="skills">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Web Designing</span>
+            <span>Frontend Development</span>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>My Projects</h2>
+
+        <div class="project">
+            <h3>1. Calculator</h3>
+            <p>
+                A simple and interactive calculator
+                developed using HTML, CSS and JavaScript.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>2. Image Gallery</h3>
+            <p>
+                A responsive image gallery that displays
+                multiple images with an enlarged preview feature.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>3. Music Player</h3>
+            <p>
+                A simple music player interface with
+                play, pause and volume controls.
+            </p>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact Me</h2>
+        <p><strong>Name:</strong> S. Boomika</p>
+        <p><strong>Email:</strong> yourname@example.com</p>
+    </section>
+
+    <footer>
+        <p>© 2026 S. Boomika. All Rights Reserved.</p>
+        <p>Personal Portfolio Website</p>
+    </footer>
+
+</body>
+</html>
